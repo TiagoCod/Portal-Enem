@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronograma</title>
+    <link rel="shortcut icon" href="img/apple-touch-icon.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style> 
+        header p{
+            font-size: 1.2em;
+            font-family: 'roboto', sans-serif;
+            
+        }
+
+        header h1{
+            margin-bottom: 0px;
+            font-size: 2.5em;
+            width: 100%;
+            font-family: 'Roboto Slab', sans-serif;
+
+        }
+
+        header{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+        }
+        
+        ul{
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        ul li{
+            display: block;
+            max-width: 700px;
+            margin: 0 auto;
+             padding: 15px;
+            list-style: none;
+        }
+
+        .cronograma li:before{
+            content: "✔️ ";
+        }
+        
+        .lista{
+            list-style-type: disc;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cronograma de Estudos</h1>
+
+        <p>Obtenha um plano de estudos eficiente para o ENEM e maximize seu potencial.</p>
+
+        <nav>
+            <a href="../index.html">Início</a>
+            <a href="materias.html">Matérias</a>
+            <a href="redacao.html">Redação</a>
+            <a href="sobre.html">Sobre</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Importância de um cronograma</h1>
+
+        <p>Ter um cronograma de estudos é uma das formas mais eficientes de manter consistência e evoluir aos poucos. O segredo não é estudar muitas horas em um único dia, mas sim manter uma rotina organizada. </p>
+
+        <p>Abaixo está um exemplo de cronograma semanal simples para estudantes que possuem pouco tempo disponível:</p>
+
+        <h2>Cronograma sugerido</h2>
+
+            
+                <ul class="cronograma">
+                        <h3>Segunda-Feira</h3>
+                        <li>Matemática (questões e teoria)</li>
+                        <li>Português /Interpretação de texto</li>
+                
+                            <h3>Terça-Feira</h3>
+                            <li>Ciências da Natureza (Biologia ou Química)</li>
+                            <li>Revisão rápida do dia anterior</li>
+                            <li>Revisão Básica</li>
+        
+
+                            <h3>Quarta-Feira</h3>
+                            <li>História e Geografia</li>
+                            <li>Atualidades e temas sociais</li>
+
+                         <h3>Quinta-Feira</h3>
+                          <li>Matemática (Foco em questões)</li>
+                          <li>Física (Conteúdo e exercícios)</li>
+                    
+                    
+                            <h3>Sábado</h3>
+                            <li>Simulado parcial (Questões variadas)</li>
+                            <li>Correção e revisão de erros</li>
+                    
+                        
+                        <h3>Domingo</h3>
+                        <li>Descanso ou revisão leve</li>
+                        <li>Organização da semana seguinte</li>
+                        
+                </ul>
+                
+            
+            <h2>Dicas para usar o cronograma</h2>
+            <ol class="lista">
+                <li>Defina metas pequenas e realistas</li>
+                <li>Evite estudar muitas matérias no mesmo dia.</li> <li>Faça revisões semanais para não esquecer.</li>
+                <li>Use um caderno ou aplicativo para anotar seus erros.</li>
+                <li>Priorize os assuntos que você mais erra.</li>
+            
+        </ol>
+        <p id="dica"><strong>Mesmo estudando pouco por dia, o resultado aparece com o tempo. O importante é manter consistência.</strong></p>
+
+
+    </main>
+    
+    <footer>
+                <p>Portal de Apoio ao ENEM — Projeto Extensionista (ADS) Desenvolvido por: Tiago Augusto © 2026 — Todos os direitos reservados</p>
+            </footer>
+    
+</body>
+</html>
